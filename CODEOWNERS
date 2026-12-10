@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @cmccmaker
+/src/backend/database.py      @cmccmaker
+/src/backend/routers/auth.py  @cmccmaker
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @cmccmaker
